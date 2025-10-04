@@ -1,20 +1,28 @@
+//Multiple Input Form
+
 let list = []
 
 function addItem() {
     let taskInput = document.getElementById("text-field")
+    let priorityInput = document.getElementById("priority-field")
     let taskValue = taskInput.value
+    let priorityValue = priorityInput.value
 
     if(taskValue === "") {
         alert("Please add task!!!")
         return
     }
 
-    list.push(taskValue)
+    list.push({
+        title: taskValue,
+        priority: priorityValue
+    })
     console.log(list)
 
     renderItem()
 
     taskInput.value = ""
+    priorityInput.value = ""
 }
 
 function renderItem() {
@@ -22,8 +30,10 @@ function renderItem() {
     for(let i = 0; i < list.length; i++) {
         listStr += 
         `<li>
-        ${list[i]}
-        <button id="trash-btn" onclick="deleteItem(${i})"><i class="uil uil-trash-alt"></i></button>
+        ${list[i].title} - ${list[i].priority}
+        <button id="trash-btn" onclick="deleteItem(${i})">
+        <i class="uil uil-trash-alt"></i>
+        </button>
         </li>`
     }
     

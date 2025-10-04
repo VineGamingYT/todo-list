@@ -19,6 +19,7 @@ body {
     border-radius: 20px;
     border: 1px solid lightgray;
     box-shadow: 7px 10px 10px 1px rgba(0, 0, 0, 0.3);
+    text-align: center;
 }
 
 .container:hover {
@@ -44,6 +45,10 @@ body {
 
 .container input:focus {
     outline: 2px solid #6991ce;
+}
+
+#text-field, #priority-field {
+    display: block;
 }
 
 .container button {
@@ -107,6 +112,7 @@ body {
 .deleteAllBtn {
     display: flex;
     justify-content: center;
+    margin-top: 20px;
 }
 
 .deleteAllBtn button {
