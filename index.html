@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Practice</title>
+</head>
+<body>
+    <div class="container">
+        <h2>To-Do List</h2>
+        <input type="text" id="text-field" name="text-field" placeholder="Add new task..." autocomplete="off">
+        <button id="btn1" class="btn" onclick="addItem()">Add Task</button>
+        <ul id="task-list">
+        </ul>
+        <div class="deleteAllBtn">
+            <button class="btn1" onclick="deleteAllItem()">
+            Delete All Task
+            <i class="uil uil-trash-alt"></i>
+            </button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

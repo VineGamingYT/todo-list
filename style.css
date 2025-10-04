@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto";
+    background-color: lightgray;
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid lightgray;
+    box-shadow: 7px 10px 10px 1px rgba(0, 0, 0, 0.3);
+}
+
+.container:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.container input {
+    padding: 5px 15px;
+    border-radius: 5px;
+    border: none;
+    outline: 2px solid lightgray;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.container input:focus {
+    outline: 2px solid #6991ce;
+}
+
+.container button {
+    padding: 5px 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background-color: green;
+    color: white;
+    margin-left: 5px;
+}
+
+.container button:hover {
+    transform: scale(1.05);
+}
+
+.container button:active {
+    transform: scale(0.95);
+}
+
+#btn1 {
+    padding: 5px 25px;
+}
+
+#task-list {
+    margin-top: 10px;
+    list-style: none;
+}
+
+#task-list li {
+    background-color: green;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    color: white;
+    padding: 10px 10px;
+    font-weight: 600;
+    /* position: relative; */
+}
+
+#task-list li:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+#task-list li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#trash-btn {
+    background-color: red;
+}
+
+#trash-btn:hover {
+    outline: 2px solid #6991ce;
+}
+
+.deleteAllBtn {
+    display: flex;
+    justify-content: center;
+}
+
+.deleteAllBtn button {
+    background-color: red;
+}
+
+.btn1 i {
+    margin-left: 5px;
+}
